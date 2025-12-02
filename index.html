@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive GIS Map - Agadir Facilities</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <h1>🗺️ Agadir Facilities</h1>
+            <div class="filters">
+                <h3>Filter by Type</h3>
+                <label><input type="checkbox" id="hospitals" checked> 🏥 Healthcare</label>
+                <label><input type="checkbox" id="schools" checked> 🎓 Schools</label>
+                <label><input type="checkbox" id="libraries" checked> 📚 Libraries</label>
+                <label><input type="checkbox" id="worships" checked> ⛪ Places of Worship</label>
+            </div>
+            <div class="stats">
+                <h3>Statistics</h3>
+                <p>Total: <span id="total">0</span> </p>
+                <p>facilities displayed: <span id="visible">0</span></p>
+            </div>
+        </aside>
+        <main class="map-container">
+            <div id="map"></div>
+        </main>
+    </div>
+    
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

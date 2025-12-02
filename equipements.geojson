@@ -1,0 +1,588 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2025-12-02T10:05:00Z",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3203406616",
+        "amenity": "place_of_worship",
+        "building": "mosque",
+        "religion": "muslim"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.5092229,
+          30.3942934
+        ]
+      },
+      "id": "node/3203406616"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3861737095",
+        "amenity": "library",
+        "name": "Bibliotheque municipale"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.5967946,
+          30.4250569
+        ]
+      },
+      "id": "node/3861737095"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3861737096",
+        "amenity": "library"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.5817339,
+          30.42854
+        ]
+      },
+      "id": "node/3861737096"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3861737097",
+        "amenity": "library"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.5685375,
+          30.4230933
+        ]
+      },
+      "id": "node/3861737097"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3861737098",
+        "amenity": "library"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.5686072,
+          30.4126477
+        ]
+      },
+      "id": "node/3861737098"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3861737099",
+        "amenity": "library",
+        "name": "Complexe culturel Mohamed Jamal Addorra"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.5511096,
+          30.4070009
+        ]
+      },
+      "id": "node/3861737099"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3920794818",
+        "amenity": "place_of_worship",
+        "religion": "muslim"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.6248341,
+          30.4263123
+        ]
+      },
+      "id": "node/3920794818"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4005984364",
+        "amenity": "place_of_worship",
+        "denomination": "evangelical",
+        "name": "Église Évangelique Au Maroc الكنيسة الإنجيلية بالمغرب",
+        "religion": "christian",
+        "service_times": "Dimanche (10h00-11h30), Mardi (19h30 – 21h00), Vendredi (19h00 – 20h30)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.6054555,
+          30.4256193
+        ]
+      },
+      "id": "node/4005984364"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4014963861",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "oncology",
+        "name": "Centre Oncologie"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.591868,
+          30.4373574
+        ]
+      },
+      "id": "node/4014963861"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4014963868",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Institut de Formation aux Carrières de Santé (IFCS)",
+        "office": "educational_institution"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.5885356,
+          30.4370606
+        ]
+      },
+      "id": "node/4014963868"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4242871937",
+        "addr:street": "Boulevard Hassan II",
+        "amenity": "clinic",
+        "email": "chliyah.m@menara.ma",
+        "healthcare": "clinic",
+        "internet_access": "wlan",
+        "name": "Clinique Agadir des spécialités",
+        "name:fr": "Clinique Agadir des spécialités",
+        "phone": "0528848484",
+        "website": "www.docteurchliyah.com"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.5942244,
+          30.4148236
+        ]
+      },
+      "id": "node/4242871937"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4400454793",
+        "amenity": "kindergarten",
+        "education": "kindergarten",
+        "name": "ayoub bouihima agadiiir",
+        "name:fr": "ayoub bouihima agadiiir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.5715422,
+          30.3990205
+        ]
+      },
+      "id": "node/4400454793"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4990112521",
+        "amenity": "hospital",
+        "healthcare": "hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.6587409,
+          30.44847
+        ]
+      },
+      "id": "node/4990112521"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5173620421",
+        "addr:postcode": "80000",
+        "addr:street": "Avenue Président Kennedy",
+        "amenity": "doctors",
+        "email": "harguil@gmail.com",
+        "healthcare": "doctor",
+        "internet_access": "wlan",
+        "name": "Laboratoire d'analyses médicales HARGUIL",
+        "name:fr": "Laboratoire d'analyses médicales HARGUIL",
+        "opening_hours": "Mo-Sa 07:00-18:30",
+        "phone": "0528848003",
+        "website": "https://laboratoire-harguil.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.592889,
+          30.4214264
+        ]
+      },
+      "id": "node/5173620421"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5320284623",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Poste médical",
+        "name:fr": "Poste médical"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.6051676,
+          30.4176305
+        ]
+      },
+      "id": "node/5320284623"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5525589219",
+        "amenity": "school",
+        "education": "school",
+        "name": "Centre Américain",
+        "phone": "+212 528821589",
+        "website": "http://www.alcagadir.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.595442,
+          30.4302106
+        ]
+      },
+      "id": "node/5525589219"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5564144521",
+        "amenity": "school",
+        "education": "school",
+        "name:en": "Anglosphere"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.5476165,
+          30.4084354
+        ]
+      },
+      "id": "node/5564144521"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6123302987",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.594056,
+          30.4166174
+        ]
+      },
+      "id": "node/6123302987"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6341846586",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name:fr": "Clinique Houda"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.538113,
+          30.3967573
+        ]
+      },
+      "id": "node/6341846586"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6341846587",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name:fr": "Mr Makroum"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.5910903,
+          30.4010916
+        ]
+      },
+      "id": "node/6341846587"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6341849287",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Docteur Aghanaj",
+        "name:fr": "Docteur Aghanaj"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.5911344,
+          30.4113411
+        ]
+      },
+      "id": "node/6341849287"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7526713285",
+        "amenity": "school",
+        "education": "school",
+        "name": "أزيار",
+        "name:ar": "أزيار",
+        "name:fr": "Azyar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.553751,
+          30.4341555
+        ]
+      },
+      "id": "node/7526713285"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7526713385",
+        "amenity": "school",
+        "education": "school",
+        "name": "لي جون طالون",
+        "name:ar": "لي جون طالون",
+        "name:fr": "Les jeunes talons"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.5620845,
+          30.4293643
+        ]
+      },
+      "id": "node/7526713385"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7526909685",
+        "amenity": "school",
+        "education": "school",
+        "name": "ابن سينا",
+        "name:ar": "ابن سينا",
+        "name:fr": "Avicenne"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.5525097,
+          30.4324333
+        ]
+      },
+      "id": "node/7526909685"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7609502986",
+        "amenity": "school",
+        "education": "school",
+        "name": "محمد السادس للنهوض بالتعليم الأولي",
+        "name:ar": "محمد السادس للنهوض بالتعليم الأولي",
+        "name:fr": "Fmps"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.5752054,
+          30.4158387
+        ]
+      },
+      "id": "node/7609502986"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7609503385",
+        "amenity": "school",
+        "education": "school",
+        "name": "بيير باشوليي",
+        "name:ar": "بيير باشوليي",
+        "name:fr": "Pierre Bachelier"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.5534867,
+          30.4340413
+        ]
+      },
+      "id": "node/7609503385"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7609503485",
+        "amenity": "school",
+        "education": "school",
+        "name": "ابن سينا",
+        "name:ar": "ابن سينا",
+        "name:fr": "Avicenne"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.5529437,
+          30.4336954
+        ]
+      },
+      "id": "node/7609503485"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10130519117",
+        "addr:street": "Boulevard Hassan I",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "pratic fatima"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.5647443,
+          30.4123849
+        ]
+      },
+      "id": "node/10130519117"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10130519217",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "pratic fatima"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.564409,
+          30.4119543
+        ]
+      },
+      "id": "node/10130519217"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10647268030",
+        "addr:city": "Agadir",
+        "addr:housenumber": "Imm Fleurida N52",
+        "addr:postcode": "80000",
+        "addr:street": "Boulevard Hassan II شارع الحسن الثاني",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "endocrinology;diabetology;fertility;e",
+        "name": "Cabinet d'Endocrinologie Dr AMGHAR FATIHA",
+        "operator": "DR AMGHAR FATIHA",
+        "operator:type": "private"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.5895797,
+          30.4099619
+        ]
+      },
+      "id": "node/10647268030"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12558700501",
+        "addr:street": "Rue Nassim",
+        "amenity": "hospital",
+        "email": "cliniquedeluniversite@gmail.com",
+        "healthcare": "hospital",
+        "name": "Clinique de L'Universite",
+        "website": "https://cliniquedeluniversite.ma/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.5237685,
+          30.3990175
+        ]
+      },
+      "id": "node/12558700501"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12600730501",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Clinique Internationale"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.5826471,
+          30.439797
+        ]
+      },
+      "id": "node/12600730501"
+    }
+  ]
+}
